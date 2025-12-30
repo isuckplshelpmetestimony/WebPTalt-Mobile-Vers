@@ -1,0 +1,31 @@
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl);
+  text-align: center;
+  min-height: 200px;
+}
+
+.icon {
+  color: var(--text-cairos-primary);
+  margin-bottom: var(--spacing-md);
+  opacity: 0.6;
+}
+
+.title {
+  font-size: var(--font-size-h3);
+  font-weight: 600;
+  color: var(--color-emphasis-text);
+  margin: 0 0 var(--spacing-sm) 0;
+}
+
+.message {
+  font-size: var(--font-size-body-regular);
+  color: var(--color-body-text);
+  margin: 0;
+  max-width: 300px;
+  line-height: 1.6;
+}
+

@@ -1,5 +1,9 @@
 'use client'
 
+// NOTE: This subjective section is currently disabled in the app flow.
+// The app now routes directly to the objective section.
+// This code is kept for future use if the subjective section needs to be re-enabled.
+
 import { ArrowLeft, ChevronRight } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import styles from './page.module.css'

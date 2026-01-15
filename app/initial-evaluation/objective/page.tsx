@@ -55,7 +55,7 @@ export default function InitialEvaluationObjectivePage() {
           <ArrowLeft size={24} />
         </button>
         <h2 className={styles.title}>Objective</h2>
-        <span className={styles.progress}>2 of 2</span>
+        <span className={styles.progress}>1 of 1</span>
       </header>
 
       <main className={styles.content}>

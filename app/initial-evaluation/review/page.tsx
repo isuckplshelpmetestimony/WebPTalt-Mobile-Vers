@@ -6,12 +6,13 @@ import { useRouter } from 'next/navigation'
 import styles from './page.module.css'
 
 const sections = [
-  {
-    id: 'subjective',
-    name: 'Subjective',
-    preview: 'Patient reports lower back pain that started 2 weeks ago after lifting a heavy box. Pain is 6/10, worse with bending, better with rest. Patient has a history of...',
-    fullText: 'Patient reports lower back pain that started 2 weeks ago after lifting a heavy box. Pain is 6/10, worse with bending, better with rest. Patient has a history of previous episodes of low back pain. Current condition includes decreased functional mobility. Onset date: 01/15/2024. Type of injury: Acute. Occupation: Construction worker. Previous treatments include rest and over-the-counter pain medication with minimal relief.'
-  },
+  // Subjective section disabled - kept for future use
+  // {
+  //   id: 'subjective',
+  //   name: 'Subjective',
+  //   preview: 'Patient reports lower back pain that started 2 weeks ago after lifting a heavy box. Pain is 6/10, worse with bending, better with rest. Patient has a history of...',
+  //   fullText: 'Patient reports lower back pain that started 2 weeks ago after lifting a heavy box. Pain is 6/10, worse with bending, better with rest. Patient has a history of previous episodes of low back pain. Current condition includes decreased functional mobility. Onset date: 01/15/2024. Type of injury: Acute. Occupation: Construction worker. Previous treatments include rest and over-the-counter pain medication with minimal relief.'
+  // },
   {
     id: 'objective',
     name: 'Objective',
@@ -60,7 +61,7 @@ export default function ReviewPage() {
   const handleEdit = (sectionId: string) => {
     // Navigate to appropriate edit page based on section
     const routes: Record<string, string> = {
-      'subjective': '/initial-evaluation/subjective',
+      // 'subjective': '/initial-evaluation/subjective', // Disabled - kept for future use
       'objective': '/initial-evaluation/objective',
       'goals': '/initial-evaluation/objective/goals',
       'assessment': '/initial-evaluation/objective/assessment',
@@ -82,7 +83,7 @@ export default function ReviewPage() {
           <div className={styles.successButtons}>
             <button
               className={styles.secondaryButton}
-              onClick={() => router.push('/initial-evaluation/subjective')}
+              onClick={() => router.push('/initial-evaluation/objective')}
             >
               Start New Note
             </button>

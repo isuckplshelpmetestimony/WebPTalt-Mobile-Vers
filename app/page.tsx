@@ -10,7 +10,7 @@ export default function Home() {
       </header>
 
       <main className={styles.main}>
-        <Link href="/initial-evaluation/subjective" className={styles.card}>
+        <Link href="/initial-evaluation/objective" className={styles.card}>
           <FileText className={styles.icon} size={48} aria-hidden="true" />
           <h2 className={styles.cardTitle}>Initial Evaluation</h2>
           <p className={styles.cardSubtitle}>
